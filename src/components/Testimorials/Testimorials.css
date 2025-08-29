@@ -1,0 +1,120 @@
+/* Container */
+.testimorials {
+  padding: 2rem 1rem;
+  background-color: #f9f9f9;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  overflow-x: hidden;
+}
+
+/* Slider wrapper */
+.slider {
+  width: 100%;
+  max-width: 1200px;
+  overflow-x: auto;
+  scroll-behavior: smooth;
+  -webkit-overflow-scrolling: touch;
+
+  /* Enable scroll snapping */
+  scroll-snap-type: x mandatory;
+}
+
+.slider ul {
+  display: flex;
+  gap: 1rem;
+  padding: 0;
+  margin: 0;
+  list-style: none;
+}
+
+/* Individual slide */
+.slide {
+  flex: 0 0 auto; /* Prevent shrinking */
+  background-color: #fff;
+  border-radius: 12px;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.1);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  cursor: pointer;
+  scroll-snap-align: center; /* Snap each slide */
+  min-width: 300px; /* Desktop default */
+}
+
+/* Hover effect */
+.slide:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 12px 24px rgba(0, 0, 0, 0.15);
+}
+
+/* User info inside slide */
+.user-info {
+  text-align: center;
+  padding: 1rem;
+}
+
+.user-info img {
+  width: 80px;
+  height: 80px;
+  border-radius: 50%;
+  object-fit: cover;
+  margin-bottom: 0.8rem;
+  border: 2px solid #ddd;
+}
+
+.user-info h1 {
+  font-size: 1rem;
+  font-weight: 600;
+  color: #333;
+  margin: 0.5rem 0 0;
+  transition: color 0.3s ease;
+}
+
+.user-info a:hover h1 {
+  color: #0077b6;
+}
+
+/* Scrollbar styling for desktop */
+.slider::-webkit-scrollbar {
+  height: 8px;
+}
+
+.slider::-webkit-scrollbar-thumb {
+  background-color: #ccc;
+  border-radius: 4px;
+}
+
+.slider::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+/* Responsive - Mobile: show only 1 slide */
+@media (max-width: 768px) {
+  .slide {
+    min-width: 90%; /* almost full width */
+  }
+
+  .user-info img {
+    width: 60px;
+    height: 60px;
+  }
+
+  .user-info h1 {
+    font-size: 0.9rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .slide {
+    min-width: 95%; /* full width */
+  }
+
+  .user-info img {
+    width: 50px;
+    height: 50px;
+  }
+
+  .user-info h1 {
+    font-size: 0.8rem;
+  }
+}
+

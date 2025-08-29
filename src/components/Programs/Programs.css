@@ -1,0 +1,72 @@
+
+.project-section {
+  display: grid;
+  gap: 1.5rem;
+  padding: 1rem;
+  background: #f9fafb; 
+}
+
+
+.project-section > div {
+  background: #ffffff;
+  border-radius: 12px;
+  padding: 1.25rem;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.project-section > div:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 6px 14px rgba(0, 0, 0, 0.12);
+}
+
+
+.project-section h1 {
+  font-size: 1.25rem;
+  font-weight: 600;
+  color: #1e293b; 
+  margin-bottom: 0.5rem;
+}
+
+.project-section p {
+  font-size: 0.95rem;
+  color: #475569; 
+  line-height: 1.6;
+}
+
+
+.project-section ul {
+  margin-top: 0.75rem;
+  padding-left: 1rem;
+}
+
+.project-section li {
+  font-size: 0.9rem;
+  color: #334155; 
+  margin-bottom: 0.4rem;
+  list-style: none;
+}
+
+
+.project-section h3 {
+  margin-top: 0.75rem;
+  font-size: 0.95rem;
+  font-weight: 600;
+  color: #0f172a; 
+}
+
+
+@media (min-width: 768px) {
+  .project-section {
+    grid-template-columns: repeat(2, 1fr);
+    padding: 2rem;
+  }
+
+  .project-section > div {
+    padding: 1.5rem;
+  }
+
+  .project-section h1 {
+    font-size: 1.5rem;
+  }
+}
